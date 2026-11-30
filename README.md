@@ -12,6 +12,8 @@ composer global require "valu/wp-codesniffer-rules:dev-master" -W
 
 Update with `composer global update "valu/wp-codesniffer-rules" -W`. The package has no tagged releases, so every update installs the latest `master`.
 
+The package requires PHP_CodeSniffer 3.13.6 or later and WPCS 3.4.1 or later, because older versions have security vulnerabilities (CVE-2026-67434, CVE-2026-45293). The update command above brings both to these versions. Check the installed version with `phpcs --version`.
+
 ## Run
 
 In a theme or plugin directory:
